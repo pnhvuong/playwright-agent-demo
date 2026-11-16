@@ -1,4 +1,4 @@
-# Playwright MCP & CLI Exploration
+# Playwright Agent
 
 A hands-on exploration of Playwright MCP and Playwright CLI for AI-powered browser automation.
 
@@ -38,3 +38,12 @@ See Playwright CLI Overview for setup and usage instructions.
 - [Playwright CLI](https://playwright.dev/docs/getting-started-cli)
 - [Model Context Protocol](https://modelcontextprotocol.io/)
 - [VS Code MCP Servers](https://code.visualstudio.com/docs/agent-customization/mcp-servers)
+
+## 3. Documentation
+
+| Document | Description |
+| --- | --- |
+| Playwright MCP Overview | MCP concepts, setup, and usage. |
+| Playwright CLI Overview | CLI installation, commands, and agent skills. |
+| Playwright Test Agents | Planner, Generator, Healer, and setup instructions. |
+| MCP vs CLI | Evaluation approach and comparison criteria. |
