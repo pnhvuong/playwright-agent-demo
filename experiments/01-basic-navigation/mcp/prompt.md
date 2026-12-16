@@ -24,7 +24,7 @@ Requirements:
 1. Navigate to the TodoMVC application.
 2. Take an accessibility snapshot to inspect the initial page.
 3. Take a screenshot of the initial browser state and save it to:
-   experiments/01-basic-navigation/screenshots/initial-state.png
+   experiments/01-basic-navigation/mcp/screenshots/initial-state.png
 4. Identify the todo input field.
 5. Add the following two todo items:
    - Buy groceries
@@ -36,7 +36,7 @@ Requirements:
    - "Buy groceries" is completed.
    - "Learn Playwright MCP" remains active.
 9. Take a screenshot of the final browser state and save it to:
-   experiments/01-basic-navigation/screenshots/final-state.png
+   experiments/01-basic-navigation/mcp/screenshots/final-state.png
 
 Execution constraints:
 
@@ -47,7 +47,7 @@ Execution constraints:
 - Do not assume an action succeeded without checking the resulting browser state.
 - Save screenshots as actual image files in the specified repository paths.
 - Do not only display screenshots in the chat.
-- If a screenshot cannot be saved to the specified path using available MCP tools
+- If the available MCP tools cannot save a screenshot to the specified path, report which screenshot is missing.
 
 At the end, report:
 1. The actions performed.

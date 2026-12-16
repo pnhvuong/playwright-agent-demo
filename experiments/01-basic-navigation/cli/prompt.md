@@ -20,7 +20,7 @@ Requirements:
  9. Capture screenshots of:
     - The initial state.
     - The final state after completing the first todo.
-10. Save the screenshots under: `experiments/cli/screenshots/`
+10. Save the screenshots under: `experiments/01-basic-navigation/cli/screenshots/`
 
 Execution rules:
 
