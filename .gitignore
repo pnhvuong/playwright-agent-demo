@@ -9,3 +9,9 @@ node_modules/
 # IDE
 .vscode/
 .idea/
+
+# Playwright MCP runtime
+.playwright-mcp/
+
+# Playwright CLI output (may contain credentials)
+.playwright-cli/

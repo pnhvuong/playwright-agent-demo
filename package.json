@@ -1,9 +1,13 @@
 {
   "name": "playwright-agent-demo",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
-  "scripts": {},
+  "description": "A reference project for comparing Playwright MCP, CLI, and agent-generated end-to-end tests.",
+  "private": true,
+  "scripts": {
+    "test": "playwright test",
+    "test:demo": "playwright test tests/agent-locators.spec.ts",
+    "typecheck": "tsc --noEmit"
+  },
   "keywords": [],
   "author": "",
   "license": "ISC",
